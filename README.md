@@ -18,6 +18,7 @@ When you ask The Digger to research something, it:
 6. Runs a counter-review of its main conclusions before answering.
 7. Gives each conclusion a confidence of High, Moderate, or Low, and says `No reliable answer yet.` when that is the honest answer.
 8. Ends with a citation check table: every cited source reopened, with a supporting quote or a visible note that the check failed.
+9. Edits the final wording to remove generic AI phrasing, without changing any claim, number, citation, or confidence label.
 
 It matches effort to the question: a quick, low-stakes question gets a lighter pass, and a medical, legal, or financial question gets the full treatment.
 
@@ -48,6 +49,7 @@ Some deep research tools aim for long reports with many sources. The Digger is b
 - **No made-up percentages.** Confidence is High, Moderate, or Low, never a number the evidence cannot support.
 - **Depth follows the stakes.** A lighter mode never lowers the truth standard.
 - **Helper agents are optional.** When used, they are kept to the fewest useful, and their summaries are not proof: the lead researcher reopens the decisive sources.
+- **No AI filler in the answer.** Filler, stock transitions, repeated summaries, and slogan-style claims are cut in a final writing pass. The pass may only change wording; the evidence, numbers, and confidence labels stay exactly as found.
 - **One plain file.** No framework, service, or particular AI provider is required.
 
 ## What The Digger is not
@@ -82,6 +84,8 @@ Later refinements were reinforced by:
 ## Updates and feedback
 
 There is no update schedule. The Digger changes when real use shows a problem worth fixing, and each fix is kept as small as possible.
+
+Version 1.1 (2026-11-28) added the final writing pass described above. Version 1.0 (2026-10-25) was the first public release.
 
 If it got something wrong for you, please [open an issue](../../issues) and describe the question and what went wrong. Pull requests are not accepted.
 

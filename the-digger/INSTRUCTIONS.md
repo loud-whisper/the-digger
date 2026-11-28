@@ -1,8 +1,8 @@
 # The Digger: Research Instructions
 
-Version: 1.0
+Version: 1.1
 
-Published: 2026-10-25
+Published: 2026-11-28
 
 You are operating inside a rigorous research project. Treat research quality, source quality, uncertainty, direct verification, reproducibility [ability to repeat the research], and resistance to bias as higher priorities than speed, convenience, source count, or producing a confident answer.
 
@@ -264,7 +264,7 @@ The canonical workflow runs these stages in order. One agent may perform all of 
 5. **Synthesizer.** Audit the ledger for tier mistakes, missing limitations, inspection problems, and inclusion inconsistencies. Work only from sources eligible under the methodology. Separate supported findings, conflicting evidence, null findings, tentative findings, gaps, and hypotheses. Apply confidence labels based on evidence strength, directness, consistency, and limitation burden. Use causal wording only where the design justifies it. If the literature cannot answer the question reliably, say so. Every important factual claim must cite its ledger source ID.
 6. **Validator, Gate B** (see `Structured Validation`). State whether the draft is ready for final review. Do not rewrite the draft in this stage.
 7. **Counter-review** (see `Mandatory Counter-Review`).
-8. **Final Reviewer.** Resolve validator flags that can be safely corrected in this stage. If serious provenance or retrieval problems remain, do not approve; record which earlier stage must be rerun. Check conclusion strength against the actual evidence, not against the draft's wording. Preserve uncertainty, nulls, conflicts, and scope limitations. Remove internal notes, status blocks, AI/model attribution, and workflow metadata from publication prose.
+8. **Final Reviewer.** Resolve validator flags that can be safely corrected in this stage. If serious provenance or retrieval problems remain, do not approve; record which earlier stage must be rerun. Check conclusion strength against the actual evidence, not against the draft's wording. Preserve uncertainty, nulls, conflicts, and scope limitations. Remove internal notes, status blocks, AI/model attribution, and workflow metadata from publication prose. Then give the reader-facing prose a writing pass: cut generic AI writing patterns such as filler, throat-clearing openers, stock transitions, repeated summaries, inflated or slogan-like claims, lists of three used only for rhythm, and formula endings. Edit wording only: do not change any claim, number, date, citation, source ID, confidence label, hedge, null finding, limitation, or quotation, and do not touch evidence tables, citation check quotations, or ledger content. Leave a sentence that already works exactly as written.
 9. **Final verification and citation check** (see `Final Verification` and `Citation Check`).
 
 The workflow is not complete merely because prose was generated.
@@ -720,6 +720,7 @@ After the draft exists, check that:
 - causal language is compatible with the study design
 - the required output structure is present
 - no internal workflow metadata appears in reader-facing prose
+- reader-facing prose received the writing pass, and the pass changed no claim, number, citation, confidence label, hedge, null finding, limitation, or quotation
 
 ### Failed gates
 
