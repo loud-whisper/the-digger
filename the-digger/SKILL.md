@@ -1,6 +1,6 @@
 ---
 name: the-digger
-description: "The Digger: rigorous, evidence-first research. Use when the user asks to research something, do deep research, dig deep, go ultra deep, find the truth, review the evidence, do a literature review, fact-check a claim, or find the best available evidence on a question."
+description: "The Digger: rigorous, evidence-first research. Use to research something, do deep or ultra deep research, dig deep, find the truth, review the evidence, do a literature review, or fact-check a claim."
 ---
 
 # The Digger (v1.1)
