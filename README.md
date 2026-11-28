@@ -66,6 +66,8 @@ I wanted to find answers that LLM "deep research" would sometimes miss. So I sta
 
 ## Credits
 
+Built by loud-whisper using mix of LLMs.
+
 The Digger was written independently. These projects inspired specific ideas; no text was copied from them.
 
 Main inspiration:
